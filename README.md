@@ -1,5 +1,7 @@
 # Player Join Notifier
 
+> [日本語版はこちら](README-ja.md)
+
 A client-side mod that notifies you with desktop notifications when other players join.
 
 A client-only Fabric mod that shows an OS desktop notification whenever **another player joins a Minecraft server** (Linux / Windows / macOS).
