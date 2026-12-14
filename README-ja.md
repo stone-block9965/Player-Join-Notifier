@@ -1,5 +1,7 @@
 # Player Join Notifier
 
+> [English version](README.md)
+
 他のプレイヤーが参加したときにデスクトップ通知で知らせる、クライアント側のModです。
 
 **別のプレイヤーがMinecraftサーバーに参加する**たびに、OSのデスクトップ通知を表示するクライアント専用のFabric Modです（Linux / Windows / macOS）。
